@@ -1,0 +1,37 @@
+# Build directories
+build/
+out/
+cmake-build-*/
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.obj.enc
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+*.lib
+*.a
+*.pdb
+*.idb
+*.ilk
+*.tlog
+
+# IDE / Editor files
+.vs/
+.vscode/
+.idea/
+*.vcxproj*
+*.sdf
+*.suo
+*.user
+*.opensdf
+
+# Runtime / OS files
+allegro.log
+plik_zapisu.txt
+.DS_Store
+Thumbs.db
